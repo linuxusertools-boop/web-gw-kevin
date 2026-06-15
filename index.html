@@ -3,7 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- ==========================================
+       🚀 SEO & GOOGLE VERIFICATION TAGS
+       ========================================== -->
     <title>KevSoft // Tokyo Light Interface</title>
+    <meta name="google-site-verification" content="vbhbnFGR-NaWf5ug3EqA8gMzj44-WTZhWSvPoBqEMX0" />
+    <meta name="description" content="KevSoft portofolio oleh Kevin, developer spesialis pembuatan bot otomatisasi cerdas (WhatsApp Bot), integrasi sistem API berlatensi rendah, dan pengembangan perangkat lunak berbasis Node.js & Linux.">
+    <meta name="keywords" content="KevSoft, Kevin Developer, Jasa Pembuatan Bot WhatsApp, WhatsApp Bot, API Gateway, Portofolio Developer, Node.js Developer Indonesia, Cyberpunk Web Design, kevsoft-id.developer.li">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Kevin (KevSoft)">
+    
+    <!-- Open Graph / Facebook / WhatsApp SEO -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kevsoft-id.developer.li/">
+    <meta property="og:title" content="KevSoft // Tokyo Light Interface - Jasa Pembuatan Bot & API">
+    <meta property="og:description" content="Ekosistem otomatisasi bot cerdas, backend terstruktur tinggi, dan gerbang API performa maksimal oleh Kevin.">
+    <meta property="og:image" content="https://res.cloudinary.com/dsx9alwop/image/upload/v1781371680/gsgnqukhbmw5unqto9wz.jpg">
+
+    <!-- Twitter SEO -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://kevsoft-id.developer.li/">
+    <meta property="twitter:title" content="KevSoft // Tokyo Light Interface">
+    <meta property="twitter:description" content="Ekosistem otomatisasi bot cerdas, backend terstruktur tinggi, dan gerbang API performa maksimal oleh Kevin.">
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -116,7 +138,6 @@
             display: flex;
             justify-content: center;
             align-items: center;
-            /* FIX: Hilang total (opacity 0) tepat di detik 2.0 sebelum background utama terbuka */
             animation: 
                 linesFadeIn 0.3s ease-out 0.8s forwards,
                 spinLines 12s linear infinite 0.8s,
@@ -128,7 +149,6 @@
             position: absolute;
             width: 0;
             height: 42%;
-            /* Membuat bentuk segitiga lancip di ujung atas (/\) */
             border-left: 3px solid transparent;
             border-right: 3px solid transparent;
             border-bottom: 250px solid rgba(255, 56, 92, 0.65);
@@ -136,14 +156,12 @@
             bottom: 50%;
         }
 
-        /* Variasi tinggi & ketebalan acak agar tidak kaku */
         .sun-ray:nth-child(even) {
             border-left: 2px solid transparent;
             border-right: 2px solid transparent;
             border-bottom: 220px solid rgba(255, 56, 92, 0.45);
         }
 
-        /* Rotasi Pancaran Lingkaran */
         .sun-ray:nth-child(1) { transform: rotate(0deg); }
         .sun-ray:nth-child(2) { transform: rotate(22.5deg); }
         .sun-ray:nth-child(3) { transform: rotate(45deg); }
@@ -161,7 +179,6 @@
         .sun-ray:nth-child(15) { transform: rotate(315deg); }
         .sun-ray:nth-child(16) { transform: rotate(337.5deg); }
 
-        /* KEYFRAMES INTRO */
         @keyframes slideLeftToCenter { to { transform: translateX(0); } }
         @keyframes slideRightToCenter { to { transform: translateX(0); } }
         
@@ -172,10 +189,7 @@
         
         @keyframes linesFadeIn { to { opacity: 1; } }
         @keyframes spinLines { 100% { transform: rotate(360deg); } }
-        
-        /* FIX: Keyframe untuk menghapus seluruh sisa garis sebelum layar menyusut */
         @keyframes linesFadeOut { to { opacity: 0; transform: scale(1.1); display: none; } }
-        
         @keyframes circleExplode { 100% { transform: scale(25); opacity: 0; } }
         @keyframes overlayWipeOut { 100% { opacity: 0; visibility: hidden; } }
 
@@ -655,9 +669,22 @@
             .intro-text-wrapper { font-size: 2.2rem; }
             .intro-center-stage { width: 100%; height: 400px; }
         }
+        
+        /* SEO Helper untuk menyembunyikan teks pelengkap robot Google */
+        .seo-hidden {
+            position: absolute;
+            width: 1px; height: 1px;
+            padding: 0; margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            border: 0;
+        }
     </style>
 </head>
 <body>
+
+    <!-- Teks SEO H1 Tersembunyi (Agar struktur robot membaca kata kunci utama paling awal) -->
+    <h1 class="seo-hidden">KevSoft ID - Jasa Pembuatan Bot WhatsApp & Developer API Server</h1>
 
     <div class="intro-overlay">
         <div class="intro-center-stage">
@@ -697,7 +724,7 @@
         <header>
             <div class="jp-logo">
                 <div class="logo-circle-container">
-                    <img src="https://res.cloudinary.com/dsx9alwop/image/upload/v1781371680/gsgnqukhbmw5unqto9wz.jpg" alt="KevSoft Logo">
+                    <img src="https://res.cloudinary.com/dsx9alwop/image/upload/v1781371680/gsgnqukhbmw5unqto9wz.jpg" alt="KevSoft Logo Resmi">
                 </div>
                 <div class="logo-text">KEVSOFT ▪ PORTOFOLIO</div>
             </div>
@@ -706,20 +733,21 @@
             </nav>
         </header>
 
+        <!-- Diubah ke tag H2 demi keseimbangan hierarki SEO karena H1 utama di atas -->
         <section class="hero" id="core" style="border:none;">
-            <span class="sys-status">KEVSOFT OWNER</span></span>
+            <span class="sys-status">KEVSOFT OWNER</span>
             <div class="title-wrapper">
-                <h1>Kevin</h1>
+                <h2>Kevin</h2>
                 <span class="latin-sub-text">Small Dev.</span>
             </div>
             <div class="jp-sub-title">東京ライト — SOFTWARE DEVELOPMENT</div>
             <div class="owner-badge">CORE_OPERATOR // KEVSOFT.ID</div>
-            <p>Mengeksekusi kode terstruktur tinggi, merancang ekosistem bot otomatisasi cerdas, serta merakit gerbang API berlatensi rendah dengan fungsionalitas mutakhir.</p>
+            <p>Mengeksekusi kode terstruktur tinggi, merancang ekosistem bot otomatisasi cerdas (WhatsApp bot development), serta merakit gerbang API berlatensi rendah dengan fungsionalitas mutakhir.</p>
         </section>
 
         <div class="banner-container">
             <div class="banner-clip">
-                <img class="city-banner" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThdAT_qMi48V10AYmC8zG_Ltz9Sk4PgWFIJEmrlIAqYrJoNZkBSFtHLW4q&s=10" alt="Tokyo Workspace Visual">
+                <img class="city-banner" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThdAT_qMi48V10AYmC8zG_Ltz9Sk4PgWFIJEmrlIAqYrJoNZkBSFtHLW4q&s" alt="Tokyo Workspace Visual Cyberpunk - KevSoft">
             </div>
             <div class="banner-caption">
                 <span>GRID // </span>
@@ -752,16 +780,15 @@
             </div>
         </div>
 
-
         <footer class="master-dark-footer">
             <div class="container">
                 <div class="footer-dark-grid">
                     <div class="footer-brand-side">
-                        <h2 class="contact-us-title">Contact<span>.us</span></h2>
+                        <h3 class="contact-us-title">Contact<span>.us</span></h3>
                         <p>Hubungi operator atau kirimkan dokumentasi penawaran proyek enkripsi, integrasi bot otomatisasi, atau pembangunan API sistem skala besar melalui kanal di samping.</p>
                     </div>
                     <div class="footer-contacts-side">
-                        <a href="https://wa.me/your-number" target="_blank" class="contact-item-row">
+                        <a href="https://wa.me/your-number" target="_blank" class="contact-item-row" rel="noopener">
                             <i class="fab fa-whatsapp"></i>
                             <div class="contact-info-text">
                                 <span class="contact-label">Secure Messaging</span>
@@ -775,7 +802,7 @@
                                 <span class="contact-value">kevsoft.id@gmail.com</span>
                             </div>
                         </a>
-                        <a href="https://github.com/kevsoft-id" target="_blank" class="contact-item-row">
+                        <a href="https://github.com/kevsoft-id" target="_blank" class="contact-item-row" rel="noopener">
                             <i class="fab fa-github"></i>
                             <div class="contact-info-text">
                                 <span class="contact-label">Development Hub</span>
